@@ -1,0 +1,119 @@
+/* Footer base */
+.footer {
+  background-color: #1d2849; /* light gray */
+  color: #1c1c1c; /* dark text */
+  padding: 40px 20px 30px;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* user-select: none; */
+}
+ 
+/* Container to center and grid layout */
+.footer-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  text-align: center;
+}
+ 
+@media(min-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: left;
+  }
+}
+ 
+/* Sections styling */
+.footer-section h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #5baf65; /* green accent */
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+ 
+.footer-section p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #d8d5d5;
+  margin: 0;
+}
+ 
+/* Links */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+ 
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+ 
+.footer-section ul li a {
+  color: #e0dfdf;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+ 
+.footer-section ul li a:hover,
+.footer-section ul li a:focus {
+  color: #9acd32; /* lighter green on hover */
+  text-decoration: underline;
+  outline: none;
+}
+ 
+/* Social icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+ 
+@media(min-width: 768px) {
+  .social-icons {
+    justify-content: flex-start;
+  }
+}
+ 
+.social-icons a img {
+  width: 28px;
+  height: 28px;
+  filter: grayscale(30%);
+  transition: filter 0.3s ease;
+}
+ 
+.social-icons a:hover img,
+.social-icons a:focus img {
+  filter: grayscale(0%);
+  outline: none;
+}
+ 
+/* Footer copyright */
+.footer-copy {
+  margin-top: 30px;
+  font-size: 0.85rem;
+  color: #8b8b8b;
+  text-align: center;
+}
+ 
+/* Responsive tweaks */
+@media(max-width: 480px) {
+  .footer {
+    padding: 30px 15px 25px;
+  }
+  .footer-section h3 {
+    font-size: 1.1rem;
+  }
+  .footer-section p,
+  .footer-section ul li a {
+    font-size: 0.9rem;
+  }
+  .social-icons a img {
+    width: 24px;
+    height: 24px;
+  }
+}
